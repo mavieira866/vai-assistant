@@ -1,0 +1,33 @@
+﻿REGRA DE NEGÓCIO: SISTEMA DE PONTOS DE FIDELIDADE
+
+
+OBJETIVO:
+Implementar programa de fidelidade onde clientes acumulam pontos por compras.
+
+
+REGRA DE ACUMULAÇÃO:
+1. R$ 1,00 em compras = 1 ponto
+2. Bônus para categorias específicas:
+   - Eletrônicos: 2x pontos
+   - Moda: 1.5x pontos
+   - Livros: 1x pontos
+3. Pontos válidos por 12 meses
+
+
+REGRA DE RESGATE:
+1. 100 pontos = R$ 1,00 em desconto
+2. Resgate mínimo: 500 pontos
+3. Limite diário: 5000 pontos
+
+
+REQUISITOS TÉCNICOS:
+1. API para consulta de saldo
+2. Dashboard administrativo
+3. Notificações por email
+4. Relatórios de utilização
+
+
+DÚVIDAS TÉCNICAS:
+- Como lidar com devoluções?
+- Melhor estratégia para cálculo em tempo real?
+- Como sincronizar com sistema de pedidos existente?

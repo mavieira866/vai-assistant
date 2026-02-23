@@ -1,0 +1,7 @@
+google-generativeai
+python-dotenv
+chromadb
+sentence-transformers
+pypdf2  # ou pymupdf (fitz) para extração de PDF
+langchain  # opcional, mas útil para chunking
+pymupdf  # alternativa mais robusta para PDF
